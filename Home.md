@@ -31,7 +31,7 @@ This app does **not ship with any official Daggerheart content**. You will need 
 
 ## 💬 Questions or Suggestions?
 
-Use the [Issues](https://github.com/triple-xl-paladin/The-Codex-Ledger/issues) tab for bugs or feature requests, or [Discussions](https://github.com/YOUR-USERNAME/YOUR-REPO/discussions) for community help and ideas.
+Use the [Issues](https://github.com/triple-xl-paladin/The-Codex-Ledger/issues) tab for bugs or feature requests, or [Discussions](https://github.com/triple-xl-paladin/The-Codex-Ledger/discussions) for community help and ideas.
 
 ---
 
